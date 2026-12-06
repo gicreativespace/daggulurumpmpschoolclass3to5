@@ -1,0 +1,25 @@
+{
+  "name": "Digital Mana Badi (Classes 3-5) – డిజిటల్ మన బడి",
+  "short_name": "Mana Badi 3-5",
+  "description": "మన సూరి - గిరితో కలిసి 3–5 తరగతుల 75 రోజుల G-FLN ఆటల యాప్! MPMP School, Dagguluru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1b6b3a",
+  "background_color": "#f6fbf8",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
